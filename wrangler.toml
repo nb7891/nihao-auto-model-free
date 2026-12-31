@@ -1,0 +1,4 @@
+name = "nihao-auto-model-free"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+# 密钥用 Secret 注入，不要写进代码：npx wrangler secret put API_KEY
